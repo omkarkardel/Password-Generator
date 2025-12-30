@@ -1,4 +1,4 @@
-# 🔐 Symbol Password Generator
+# 🔐 Password Generator
 
 A simple and secure **Symbol Password Generator** built using **HTML5, CSS3, and JavaScript**.  
 It allows users to generate strong passwords by selecting uppercase letters, lowercase letters, numbers, and symbols.
@@ -21,9 +21,10 @@ It allows users to generate strong passwords by selecting uppercase letters, low
 ---
 
 ## 🌐 Live Demo
-👉 [Add your deployed project link here]
+👉 [(https://password-generator-ok.netlify.app/)]
 
 ---
 
 ⭐ Don’t forget to star the repository if you find it useful!
+
 
